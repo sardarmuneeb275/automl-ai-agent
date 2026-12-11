@@ -9,7 +9,7 @@ Built at **intermediate level** for a BS Data Science student: simple clean
 architecture, commented code, free/open-source tools only, professional
 dark dashboard. No API key required.
 
-![Dashboard preview](screenshots/dashboard-preview.png)
+![Dashboard preview](dashboard-preview.png)
 *UI preview image (illustration of the dashboard layout).*
 
 ## ✨ Features
