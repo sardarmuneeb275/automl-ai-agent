@@ -9,6 +9,11 @@ Built at **intermediate level** for a BS Data Science student: simple clean
 architecture, commented code, free/open-source tools only, professional
 dark dashboard. No API key required.
 
+### 🚀 [Try the live demo](https://automl-ai-agent-muneeb.streamlit.app)
+
+No installation needed — the iris sample dataset is preloaded, just press
+**Start** and watch the agent plan, train, and report.
+
 ![Dashboard preview](dashboard-preview.png)
 *UI preview image (illustration of the dashboard layout).*
 
