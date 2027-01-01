@@ -62,7 +62,10 @@ with st.sidebar:
     st.header("📂 Dataset")
     uploaded = st.file_uploader("Upload CSV / Excel / JSON", type=["csv", "xlsx", "json"])
     samples = sorted(p.name for p in (ROOT / "data").glob("*.csv"))
-    sample = st.selectbox("…or pick a sample dataset", ["(none)"] + samples)
+    # Default to iris so a first-time visitor can press Start immediately.
+    default_sample = samples.index("iris.csv") + 1 if "iris.csv" in samples else 0
+    sample = st.selectbox("…or pick a sample dataset", ["(none)"] + samples,
+                          index=default_sample)
 
     if uploaded is not None:
         tmp = files.ensure_outputs() / uploaded.name
